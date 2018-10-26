@@ -21,3 +21,7 @@ Koen Schaper - 11029986
 [5. Faceted Search](https://github.com/KLSchaper/CornellSearch/wiki/Faceted-Search)
 
 [6. Evaluate](https://github.com/KLSchaper/CornellSearch/wiki/Evaluate)
+
+## Presentation
+
+A Google docs link to our [presentation](https://docs.google.com/presentation/d/1Z2tuyElqfzZrYr1UrhTgNSjFmvmSyIOwQOT1EfYhAZ8/edit?usp=sharing)
