@@ -12,12 +12,12 @@ Koen Schaper - 11029986
 
 [1. Search](https://github.com/KLSchaper/CornellSearch/wiki/Search)
 
-[2. Advanced Search](https://github.com/KLSchaper/CornellSearch/wiki/Advanced_Search)
+[2. Advanced Search](https://github.com/KLSchaper/CornellSearch/wiki/Advanced-Search)
 
 [3. Wordcloud](https://github.com/KLSchaper/CornellSearch/wiki/Wordcloud)
 
 [4. Timeline](https://github.com/KLSchaper/CornellSearch/wiki/Timeline)
 
-[5. Faceted Search](https://github.com/KLSchaper/CornellSearch/wiki/Faceted_Search)
+[5. Faceted Search](https://github.com/KLSchaper/CornellSearch/wiki/Faceted-Search)
 
 [6. Evaluate](https://github.com/KLSchaper/CornellSearch/wiki/Evaluate)
