@@ -1,3 +1,3 @@
-# Search
+### Searching the documents
 
-We did search
+For our basic search we used the 
