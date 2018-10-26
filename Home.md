@@ -8,7 +8,7 @@ Koen Schaper - 11029986
 
 **Table of Contents**
 
-[Assignment](https://github.com/KLSchaper/CornellSearch/wiki/Assignment)\
+[0. Assignment](https://github.com/KLSchaper/CornellSearch/wiki/Assignment)\
 [1. Search](https://github.com/KLSchaper/CornellSearch/wiki/Search)\
 [2. Advanced Search](https://github.com/KLSchaper/CornellSearch/wiki/Advanced-Search)\
 [3. Wordcloud](https://github.com/KLSchaper/CornellSearch/wiki/Wordcloud)\
