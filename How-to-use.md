@@ -10,7 +10,5 @@ This is a description of how our search engine should be used.
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;a) Just text, executes normal search.\
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;b) Query containing \<field='FIELD'\> to run advanced search on your chosen author, &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;abstract or title.\
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;c) Query containing \<date='YEAR-MONTH-DAY'\> to run advanced search on your chosen &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;date.\
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;d) Query containing \<date='YEAR-MONTH-DAY:YEAR-MONTH-DAY'\> to run advanced\
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;search between your chosen dates.\
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;e) Query containing \<facet='FACETS'\> to run faceted search on your chosen facets.
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;d) Query containing \<facet='FACETS'\> to run faceted search on your chosen facets.
 8. Enjoy!
