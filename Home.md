@@ -15,6 +15,7 @@ Koen Schaper - 11029986
 [4. Timeline](https://github.com/KLSchaper/CornellSearch/wiki/Timeline)\
 [5. Faceted Search](https://github.com/KLSchaper/CornellSearch/wiki/Faceted-Search)\
 [6. Evaluate](https://github.com/KLSchaper/CornellSearch/wiki/Evaluate)\
+\
 [How to use](https://github.com/KLSchaper/CornellSearch/wiki/How-to-use)
 
 ## Presentation
