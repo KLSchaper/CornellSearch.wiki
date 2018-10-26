@@ -8,7 +8,7 @@ This is a description of how our search engine should be used.
 6. Run interface.py, to use the search engine.
 7. IMPORTANT: possible queries:\
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;a) Just text, executes normal search.\
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;b) Query containing \<author='AUTHOR'\> to run advanced search on your chosen author.\
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;b) Query containing \<field='FIELD'\> to run advanced search on your chosen author, &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;abstract or title.\
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;c) Query containing \<date='YEAR-MONTH-DAY'\> to run advanced search on your chosen &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;date.\
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;d) Query containing \<date='YEAR-MONTH-DAY:YEAR-MONTH-DAY'\> to run advanced\
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;search between your chosen dates.\
