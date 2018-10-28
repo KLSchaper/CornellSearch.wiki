@@ -2,7 +2,7 @@
 
 We tested our search engine with the following queries: 3 simple search queries, 1 advanced search query and 1 faceted search query.
 
-`<topic number="1"  >
+> <topic number="1"  >
     <query>black hole event horizon</query>
     <description>Find information on the event horizon of black holes.
     </description>
