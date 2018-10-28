@@ -1,3 +1,5 @@
 # Faceted Search
 
 We implemented faceted search in a very similar way to advanced search, using keyword tags as facets. Keywords are not provided for many of the documents, so faceted search has quit low recall. But the option is still available and functional: when given a facet, search is restricted to that facet.
+
+Looking at the evaluation scores for our faceted search query, the row of 0's is a bit misleading as to how well the faceted part worked. Most of the documents clearly had something to do with quantummechanics, so the specified facet had done it's work quite well. However, none of the results were specifically about quantum radiation, which was the specified information need. Since looking for radiation related articles in the quantum facet is just like normal search, which works reasonably well, we suspect there are no articles on quantum radiation that actualy have keywords, or have "quantum" as a keyword.
