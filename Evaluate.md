@@ -43,7 +43,7 @@ We let 2 judges judge the 10 results on relevancy to the information need, repre
 | 5     |0000000000|0000000000| 0.0  | 0.0  |
 |       |          |      Avg.| 0.26 | 0.12 |
 
-As you can see, query 2, 3 and 5 did not return any relevant results. This probably has to do with the fact that our database is focussed around High Energy Physics, a topic we know very little about, and could not give knowledgeable about. For more on the evaluation of simple search, advanced search and faceted search, see the respective wiki pages.
+As you can see, query 2, 3 and 5 did not return any relevant results. This probably has to do with the fact that our database is focussed around High Energy Physics, a topic we know very little about, and could not give knowledgeable about. But you can see that the queries that did return relevant results show that higher ranked result have a higher chance of being relevant. For more on the evaluation of simple search, advanced search and faceted search, see the respective wiki pages.
 
 We calculated Cohen's Kappa for the judges agreement score (0 = minimal agreement, 1 = maximal agreement).\
 Kappa = 0.5592
