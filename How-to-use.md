@@ -1,7 +1,7 @@
 This is a description of how our search engine should be used.
 
 1. Download and unpack the ZIP.
-2. Make sure you have all the right packages installed; mainly Elasticsearch, Wordcloud and NLTK.
+2. Make sure you have all the right packages installed; mainly Elasticsearch, Wordcloud and NLTK. Also, if you want to open the returned documents, you will need Atom installed, since the title links in our interface open articles in Atom.
 3. Run Latex_parsing.py with an internet connection. This downloads and parses all the data in a way the rest of the program can use it.
 4. Run Elasticsearch locally.
 5. Run search.py, which indexes all downloaded data to Elasticsearch.
